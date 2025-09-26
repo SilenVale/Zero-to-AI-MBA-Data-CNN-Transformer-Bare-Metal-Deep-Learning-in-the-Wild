@@ -1,0 +1,2 @@
+# Zero-to-AI-MBA-Data-CNN-Transformer-Bare-Metal-Deep-Learning-in-the-Wild
+2025年0基础技术测试的开源实验手账：前两题用MBA录取数据实战数据清洗、缺失值花式填充、One-Hot/归一化，并用线性/逻辑/MLP对比训练与测试准确率差距，有详细注释，第三题起换赛道，纯NumPy手撕CNN，实现Conv2d、ReLU、MaxPool、Flatten、Softmax，搭出能跑MNIST的TinyCNN，逐层打印tensor形状；第四题转攻Transformer，从Word2Vec到Multi-Head Self-Attention，先手写缩放点积再对齐PyTorch；第五题直接上线CLIP，把SigLIP部署本地，在Food101完成zero-shot、embedding降维、linear probing和Gemini API对比。所有代码可一键复现，踩坑记录全公开
